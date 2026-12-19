@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-redoxos-maintenance
-description: Maintain SigmaOS-linux-redoxos (system): SigmaOS component: SigmaOS-linux-redoxos
+description: "Maintain SigmaOS-linux-redoxos (system): SigmaOS component: SigmaOS-linux-redoxos"
 ---
 
 # SigmaOS-linux-redoxos Maintenance & Parity Skill
