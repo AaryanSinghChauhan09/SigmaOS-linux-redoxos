@@ -1,6 +1,6 @@
 # SigmaOS-linux-redoxos
 
-SigmaOS component: SigmaOS-linux-redoxos
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
